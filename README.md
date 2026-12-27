@@ -72,7 +72,7 @@ Sparky has a native Wear OS companion app (same APK package family, sideload to 
 
 - **Lockbox code**: today's site lockbox code on your wrist, no phone needed at the door.
 - **Parking ticket guard**: parking timer with wrist vibration before your paid parking expires.
-- **Timesheet clock-in/out**: clock in and out from the watch; hours sync to your phone account.
+- **Service-call timesheet**: tap clock-in on the watch when you arrive at the job site to start timing; tap clock-out when you leave to stop, and the hours are automatically submitted to a new work order.
 - **Draft notifications**: new-draft and reminder pushes mirror to the watch.
 - **Voice entry via watch AI assistant**: with AI assistant entry set up, speak materials to Muse on your watch; drafts land in your inbox for phone confirmation.
 
@@ -80,6 +80,6 @@ Sparky 有原生 Wear OS 手表伴侣 app（无线调试推送安装，同其他
 
 - **锁盒密码**：当天工地锁盒密码抬腕可见，门口不用掏手机。
 - **停车防抄牌**：停车计时，付费停车到期前手表震动提醒挪车。
-- **工时打卡**：手表上下班打卡，工时同步手机账号。
+- **工时打卡**：Service call 到达工作地点后在手表点击打卡开始计时，离开时再点击打卡结束计时，工时自动提交到新建工作单。
 - **草稿通知**：新草稿与提醒推送同步到手表。
 - **手表 AI 助手录入**：配好 AI 助手录入后，对手表 Muse 说材料，草稿进收件箱手机确认。
