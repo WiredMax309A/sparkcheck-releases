@@ -1,5 +1,12 @@
 # Sparky 309A
 
+[![Latest Release](https://img.shields.io/github/v/release/WiredMax309A/sparkcheck-releases?style=flat-square&color=ffb020&labelColor=0b1220)](https://github.com/WiredMax309A/sparkcheck-releases/releases/latest)
+[![Platform](https://img.shields.io/badge/Platform-Android%20%2B%20Wear%20OS-ffb020?style=flat-square&labelColor=0b1220)](https://github.com/WiredMax309A/sparkcheck-releases/releases/latest)
+[![Install Guide](https://img.shields.io/badge/Web%20Guide-app.wiredmax.cv%2Fsparky-ffb020?style=flat-square&labelColor=0b1220)](https://app.wiredmax.cv/sparky/)
+[![WiredMax Apps](https://img.shields.io/badge/WiredMax%20Apps-app.wiredmax.cv-ffb020?style=flat-square&labelColor=0b1220)](https://app.wiredmax.cv/)
+
+> **Install & Usage Guide / 安装与使用页面：** [https://app.wiredmax.cv/sparky/](https://app.wiredmax.cv/sparky/) · [WiredMax Apps](https://app.wiredmax.cv/)
+
 Voice material lists for electricians. Speak the materials on site, get an itemized list. Built by a 309A licensed electrician in Ontario.
 
 电工现场材料语音清单：在工地上说一遍要用的材料，自动整理成条目清单。安省 309A 持证电工开发。
