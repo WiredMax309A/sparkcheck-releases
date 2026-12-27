@@ -1,2 +1,49 @@
-# sparkcheck-releases
-Official signed APK releases for SparkCheck 309A (binaries only, no source code)
+# Sparky 309A
+
+Voice material lists for electricians. Speak the materials on site, get an itemized list. Built by a 309A licensed electrician in Ontario.
+
+电工现场材料语音清单：在工地上说一遍要用的材料，自动整理成条目清单。安省 309A 持证电工开发。
+
+## Download / 下载
+
+Get the latest formal release APK from [Releases](https://github.com/WiredMax309A/sparkcheck-releases/releases/latest), or directly from [app.wiredmax.cv](https://app.wiredmax.cv).
+
+在 [Releases](https://github.com/WiredMax309A/sparkcheck-releases/releases/latest) 下载最新正式版 APK，或从 [app.wiredmax.cv](https://app.wiredmax.cv) 直接下载。
+
+## Install / 安装
+
+1. Download the APK on your Android phone and tap to install. Allow "install unknown apps" for your browser/file manager if prompted.
+2. Open Sparky and register with your email, then log in.
+3. Create your company or join your team's company as instructed by your team lead.
+4. Grant permissions when prompted: **Microphone** (voice entry), **Notifications** (draft confirmations and reminders), **Camera/Photos** (site photos, optional).
+
+1. 在安卓手机下载 APK 点开安装，提示时允许浏览器/文件管理器「安装未知应用」。
+2. 打开 Sparky，用邮箱注册后登录。
+3. 创建公司，或按队长指引加入团队公司。
+4. 按提示授权：**麦克风**（语音录入必需）、**通知**（草稿确认与提醒）、**相机/相册**（工地照片，可选）。
+
+## Basic use / 基本用法
+
+- **Voice entry**: open a work order, tap voice entry, speak materials naturally (e.g. "twenty feet of twelve-two, six receptacles, two switches"). Review the split items, edit if needed, then confirm.
+- **Drafts**: entries land as drafts first; only you confirm your own drafts.
+- **Code reference**: scene cards for common installations, search by task (kitchen, bathroom, panel...).
+- **Calculators**: voltage drop, ampacity and other toolbox calculators.
+
+- **语音录入**：打开工作单，点语音录入，自然说话报材料（如「12/2 线二十英尺、插座六个、开关两个」），检查拆分条目，修改后确认。
+- **草稿**：录入先成草稿，只有本人能确认自己的草稿。
+- **规范速查**：按场景卡片查常用安装规定，可按事务搜索（厨房、浴室、配电盘…）。
+- **计算器**：压降、载流量等工具箱计算。
+
+## Updates / 更新
+
+Download the newest formal release from the same link and install over the old version; your data stays.
+
+从同一链接下载最新正式版覆盖安装即可，数据保留。
+
+## Notes / 说明
+
+- Android only for now.
+- Team beta: report issues to your team lead.
+
+- 目前仅安卓。
+- 团队内测中，问题反馈给队长。
