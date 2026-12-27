@@ -65,3 +65,15 @@ Let your AI assistant (Muse / Gemini) enter materials for you:
 3. 用大白话告诉助手材料，它会替你提交到 Sparky。
 4. 录入先进入**你自己的待确认草稿**，检查、修改后确认；只有本人能确认，确认后团队才可见。
 5. 令牌 90 天过期，可随时在 app 里撤销。令牌泄露最多在你收件箱产生垃圾草稿，无其他风险。
+
+## Watch / 手表
+
+Sparky has no separate watch app yet, but two watch flows already work:
+
+- **Draft notifications on your wrist**: Sparky push notifications (new draft, reminders) mirror to your paired Wear OS watch automatically. Enable notification mirroring for Sparky in the watch companion app if you don't see them.
+- **Voice entry via watch AI assistant**: with AI assistant entry set up (above), speak materials to Muse on your watch; the draft lands in your Sparky inbox for confirmation on your phone. Hands stay on the tools.
+
+Sparky 暂无独立手表 app，但两个手表流程已可用：
+
+- **草稿通知到手腕**：Sparky 推送（新草稿、提醒）自动同步到配对的 Wear OS 手表；没看到时在手表配套 app 里开启 Sparky 通知同步。
+- **手表 AI 助手录入**：配好 AI 助手录入（见上）后，对着手表上的 Muse 说材料，草稿进入 Sparky 待确认收件箱，手机上确认。双手不用离开工具。
