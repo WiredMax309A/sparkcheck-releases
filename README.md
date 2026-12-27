@@ -66,14 +66,20 @@ Let your AI assistant (Muse / Gemini) enter materials for you:
 4. 录入先进入**你自己的待确认草稿**，检查、修改后确认；只有本人能确认，确认后团队才可见。
 5. 令牌 90 天过期，可随时在 app 里撤销。令牌泄露最多在你收件箱产生垃圾草稿，无其他风险。
 
-## Watch / 手表
+## Watch app / 手表 app
 
-Sparky has no separate watch app yet, but two watch flows already work:
+Sparky has a native Wear OS companion app (same APK package family, sideload to watch via wireless debugging like other Wear apps, or install from the phone companion app if offered):
 
-- **Draft notifications on your wrist**: Sparky push notifications (new draft, reminders) mirror to your paired Wear OS watch automatically. Enable notification mirroring for Sparky in the watch companion app if you don't see them.
-- **Voice entry via watch AI assistant**: with AI assistant entry set up (above), speak materials to Muse on your watch; the draft lands in your Sparky inbox for confirmation on your phone. Hands stay on the tools.
+- **Lockbox code**: today's site lockbox code on your wrist, no phone needed at the door.
+- **Parking ticket guard**: parking timer with wrist vibration before your paid parking expires.
+- **Timesheet clock-in/out**: clock in and out from the watch; hours sync to your phone account.
+- **Draft notifications**: new-draft and reminder pushes mirror to the watch.
+- **Voice entry via watch AI assistant**: with AI assistant entry set up, speak materials to Muse on your watch; drafts land in your inbox for phone confirmation.
 
-Sparky 暂无独立手表 app，但两个手表流程已可用：
+Sparky 有原生 Wear OS 手表伴侣 app（无线调试推送安装，同其他手表 app；或手机配套 app 提示时安装）：
 
-- **草稿通知到手腕**：Sparky 推送（新草稿、提醒）自动同步到配对的 Wear OS 手表；没看到时在手表配套 app 里开启 Sparky 通知同步。
-- **手表 AI 助手录入**：配好 AI 助手录入（见上）后，对着手表上的 Muse 说材料，草稿进入 Sparky 待确认收件箱，手机上确认。双手不用离开工具。
+- **锁盒密码**：当天工地锁盒密码抬腕可见，门口不用掏手机。
+- **停车防抄牌**：停车计时，付费停车到期前手表震动提醒挪车。
+- **工时打卡**：手表上下班打卡，工时同步手机账号。
+- **草稿通知**：新草稿与提醒推送同步到手表。
+- **手表 AI 助手录入**：配好 AI 助手录入后，对手表 Muse 说材料，草稿进收件箱手机确认。
