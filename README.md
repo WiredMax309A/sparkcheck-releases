@@ -47,3 +47,21 @@ Download the newest formal release from the same link and install over the old v
 
 - 目前仅安卓。
 - 团队内测中，问题反馈给队长。
+
+## AI assistant entry / AI 助手录入
+
+Let your AI assistant (Muse / Gemini) enter materials for you:
+
+1. In Sparky, open the AI assistant entry settings and generate your personal config code ("说明书+钥匙").
+2. Paste the whole config code to your AI assistant in a chat. No technical setup needed.
+3. Tell your assistant the materials in plain words; it submits them to Sparky for you.
+4. Entries arrive as **drafts in your own inbox** — review, edit if needed, and confirm. Only you can confirm your drafts; the team sees them after confirmation.
+5. The token expires after 90 days and can be revoked anytime in the app. A leaked token can only create junk drafts in your inbox, nothing more.
+
+让你的 AI 助手（Muse / Gemini）帮你录材料：
+
+1. 在 Sparky 里打开 AI 助手录入设置，生成你的专属配置码（「说明书+钥匙」）。
+2. 把整段配置码粘贴给你的 AI 助手，无需任何技术设置。
+3. 用大白话告诉助手材料，它会替你提交到 Sparky。
+4. 录入先进入**你自己的待确认草稿**，检查、修改后确认；只有本人能确认，确认后团队才可见。
+5. 令牌 90 天过期，可随时在 app 里撤销。令牌泄露最多在你收件箱产生垃圾草稿，无其他风险。
