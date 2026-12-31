@@ -38,7 +38,7 @@ except ImportError:  # pragma: no cover - fallback when running outside Muse run
         )
 
 
-__version__ = "1.1.0"
+__version__ = "1.1.1"
 
 PROVIDER = "custom.sparky"
 ENDPOINT = "https://yjbafdhcidsoggczttga.supabase.co/functions/v1/agent-mcp"
@@ -325,7 +325,7 @@ def _apply_surrogate(
             headers = res
         return urllib.request.Request(req.full_url, data=req.data, headers=headers, method=req.get_method())
     else:
-        res = add_surrogate_to_request(req, provider)
+        host=urllib.parse.urlsplit(req.full_url).hostname; res = add_surrogate_to_request(req, provider, allowed_hosts=[host])
 
     if isinstance(res, urllib.request.Request):
         return res
